@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Restore
+        run: dotnet restore Omnicell.EntityTable.sln
+      - name: Test
+        run: dotnet test Omnicell.EntityTable.sln --no-restore --configuration Release
+      - name: Pack packages to local feed
+        run: |
+          dotnet pack src/Omnicell.EntityTable.Abstractions/Omnicell.EntityTable.Abstractions.csproj --no-restore --configuration Release --output artifacts/packages
+          dotnet pack src/Omnicell.EntityTable.Dapper.SqlServer/Omnicell.EntityTable.Dapper.SqlServer.csproj --no-restore --configuration Release --output artifacts/packages
+      - name: Restore consumer against local package feed
+        run: dotnet restore samples/Consumer/Consumer.csproj
+      - name: Build and run consumer
+        run: |
+          dotnet build samples/Consumer/Consumer.csproj --no-restore --configuration Release
+          dotnet run --no-build --no-restore --configuration Release --project samples/Consumer/Consumer.csproj

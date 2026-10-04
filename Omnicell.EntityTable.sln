@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Omnicell.EntityTable.Abstractions", "src\Omnicell.EntityTable.Abstractions\Omnicell.EntityTable.Abstractions.csproj", "{48B25911-2F8D-47F7-8EC8-D273E2A5E94E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Omnicell.EntityTable.Dapper.SqlServer", "src\Omnicell.EntityTable.Dapper.SqlServer\Omnicell.EntityTable.Dapper.SqlServer.csproj", "{B6064948-4562-4771-994F-5CEFA6C324EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Omnicell.EntityTable.Tests", "tests\Omnicell.EntityTable.Tests\Omnicell.EntityTable.Tests.csproj", "{0C59F10D-F64B-4AE4-8C85-77524652509D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{48B25911-2F8D-47F7-8EC8-D273E2A5E94E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48B25911-2F8D-47F7-8EC8-D273E2A5E94E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48B25911-2F8D-47F7-8EC8-D273E2A5E94E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48B25911-2F8D-47F7-8EC8-D273E2A5E94E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6064948-4562-4771-994F-5CEFA6C324EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6064948-4562-4771-994F-5CEFA6C324EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6064948-4562-4771-994F-5CEFA6C324EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6064948-4562-4771-994F-5CEFA6C324EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C59F10D-F64B-4AE4-8C85-77524652509D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C59F10D-F64B-4AE4-8C85-77524652509D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C59F10D-F64B-4AE4-8C85-77524652509D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C59F10D-F64B-4AE4-8C85-77524652509D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
