@@ -70,3 +70,8 @@ authorization remains the consuming application's responsibility.
 Package versions are centrally managed in `Directory.Build.props`. Public
 contract changes should follow SemVer. Configure approved private NuGet feeds
 and CI credentials outside source control; never commit credentials.
+
+## Architecture and API reference
+
+- [Architecture diagram](docs/architecture.mmd)
+- [API and implementation reference](docs/api-reference.md)

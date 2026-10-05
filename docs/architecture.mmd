@@ -1,0 +1,57 @@
+flowchart LR
+    Host["Host application<br/>controller, auth, user identity,<br/>connection factory"]
+    Contracts["EpiCms.EntityTable.Abstractions<br/>definitions, columns, query,<br/>schema, filters, page"]
+    Builder["EntityTableRegistryBuilder<br/>identifier/config validation"]
+    Registry["IEntityTableRegistry<br/>case-insensitive source lookup"]
+    Dapper["EpiCms.EntityTable.Dapper.SqlServer<br/>DapperEntityTableService"]
+    Factory["IEntityTableConnectionFactory<br/>host supplies connection lifecycle"]
+    SQL["SQL Server<br/>configured table/columns"]
+    Consumer["Consumer sample / tests<br/>composition and registry validation"]
+
+    Host --> Contracts
+    Host -->|AddEntityTableSources| Builder
+    Builder -->|Build immutable lookup| Registry
+    Host -->|AddDapperEntityTables| Dapper
+    Dapper --> Registry
+    Dapper --> Factory
+    Factory --> SQL
+    Dapper -->|parameterized values;<br/>validated identifiers| SQL
+    Consumer --> Builder
+    Consumer --> Dapper
+
+    subgraph Schema["Schema flow"]
+        SchemaRequest["GetSchemaAsync(sourceKey)"]
+        Definition["EntityTableDefinition"]
+        SchemaResult["EntityTableSchema"]
+        SchemaRequest --> Definition --> SchemaResult
+    end
+    Host --> SchemaRequest
+    Registry --> Definition
+
+    subgraph Rows["Row query flow"]
+        Request["Query + current user ID"]
+        Validate["Validate paging and sort key"]
+        Compose["Compose scope/search/date/status predicates"]
+        Query["SELECT page + COUNT(*)"]
+        Shape["Camel-case row dictionaries + total"]
+        Request --> Validate --> Compose --> Query --> Shape
+    end
+    Host --> Request
+    Dapper --> Validate
+    Dapper --> Compose
+    Dapper --> Query
+    SQL --> Query
+    Query --> Shape
+
+    subgraph Filters["Filter options flow"]
+        FilterRequest["GetFiltersAsync"]
+        DateCheck{"Date column configured?"}
+        Years["Distinct YEAR values<br/>with user scope"]
+        Empty["Empty years"]
+        FilterRequest --> DateCheck
+        DateCheck -->|yes| Years
+        DateCheck -->|no| Empty
+    end
+    Host --> FilterRequest
+    Dapper --> DateCheck
+    Dapper --> Years
