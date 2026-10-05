@@ -10,8 +10,8 @@ concrete table definitions.
 
 | Package | Purpose |
 | --- | --- |
-| `Omnicell.EntityTable.Abstractions` | Source/column definitions, registry, query/schema/filter contracts, and connection-factory interface. |
-| `Omnicell.EntityTable.Dapper.SqlServer` | Dapper SQL Server implementation and dependency-injection extensions. |
+| `EpiCms.EntityTable.Abstractions` | Source/column definitions, registry, query/schema/filter contracts, and connection-factory interface. |
+| `EpiCms.EntityTable.Dapper.SqlServer` | Dapper SQL Server implementation and dependency-injection extensions. |
 
 The application-specific controller, authentication/current-user lookup, and
 EF Core connection factory are not included. Other database providers or SQL
@@ -22,10 +22,10 @@ dialects should be implemented as separate adapters.
 Requirements: .NET 8 SDK.
 
 ```sh
-dotnet restore Omnicell.EntityTable.sln
-dotnet test Omnicell.EntityTable.sln
-dotnet pack src/Omnicell.EntityTable.Abstractions/Omnicell.EntityTable.Abstractions.csproj -c Release -o artifacts/packages
-dotnet pack src/Omnicell.EntityTable.Dapper.SqlServer/Omnicell.EntityTable.Dapper.SqlServer.csproj -c Release -o artifacts/packages
+dotnet restore EpiCms.EntityTable.sln
+dotnet test EpiCms.EntityTable.sln
+dotnet pack src/EpiCms.EntityTable.Abstractions/EpiCms.EntityTable.Abstractions.csproj -c Release -o artifacts/packages
+dotnet pack src/EpiCms.EntityTable.Dapper.SqlServer/EpiCms.EntityTable.Dapper.SqlServer.csproj -c Release -o artifacts/packages
 dotnet restore samples/Consumer/Consumer.csproj
 dotnet run --project samples/Consumer/Consumer.csproj
 ```

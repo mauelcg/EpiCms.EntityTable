@@ -15,7 +15,7 @@
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="../../src/Omnicell.EntityTable.Abstractions/Omnicell.EntityTable.Abstractions.csproj" />
-    <ProjectReference Include="../../src/Omnicell.EntityTable.Dapper.SqlServer/Omnicell.EntityTable.Dapper.SqlServer.csproj" />
+    <ProjectReference Include="../../src/EpiCms.EntityTable.Abstractions/EpiCms.EntityTable.Abstractions.csproj" />
+    <ProjectReference Include="../../src/EpiCms.EntityTable.Dapper.SqlServer/EpiCms.EntityTable.Dapper.SqlServer.csproj" />
   </ItemGroup>
 </Project>

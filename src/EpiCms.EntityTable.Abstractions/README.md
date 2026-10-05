@@ -1,4 +1,4 @@
-# Omnicell.EntityTable.Abstractions
+# EpiCms.EntityTable.Abstractions
 
 Provider-independent contracts for configurable database-backed entity tables:
 source definitions, column/schema models, query parameters, paging/filter

@@ -6,7 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Omnicell.EntityTable.Abstractions" Version="0.1.0" />
-    <PackageReference Include="Omnicell.EntityTable.Dapper.SqlServer" Version="0.1.0" />
+    <PackageReference Include="EpiCms.EntityTable.Abstractions" Version="0.1.0" />
+    <PackageReference Include="EpiCms.EntityTable.Dapper.SqlServer" Version="0.1.0" />
   </ItemGroup>
 </Project>

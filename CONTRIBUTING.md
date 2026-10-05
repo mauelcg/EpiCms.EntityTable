@@ -1,6 +1,6 @@
 # Contributing
 
-- Keep contracts and source validation in `Omnicell.EntityTable.Abstractions`.
+- Keep contracts and source validation in `EpiCms.EntityTable.Abstractions`.
 - Keep SQL Server-specific query behavior in the Dapper SQL Server adapter.
 - Keep authentication, HTTP controllers, current-user resolution, database
   connection ownership, and source configuration in the consuming application.

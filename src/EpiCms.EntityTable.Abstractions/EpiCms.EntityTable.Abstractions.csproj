@@ -5,7 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <IsPackable>true</IsPackable>
-    <PackageId>Omnicell.EntityTable.Abstractions</PackageId>
+    <PackageId>EpiCms.EntityTable.Abstractions</PackageId>
     <Description>Provider-independent contracts and source registry for configurable entity tables.</Description>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>

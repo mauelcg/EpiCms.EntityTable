@@ -14,13 +14,13 @@ jobs:
         with:
           dotnet-version: 8.0.x
       - name: Restore
-        run: dotnet restore Omnicell.EntityTable.sln
+        run: dotnet restore EpiCms.EntityTable.sln
       - name: Test
-        run: dotnet test Omnicell.EntityTable.sln --no-restore --configuration Release
+        run: dotnet test EpiCms.EntityTable.sln --no-restore --configuration Release
       - name: Pack packages to local feed
         run: |
-          dotnet pack src/Omnicell.EntityTable.Abstractions/Omnicell.EntityTable.Abstractions.csproj --no-restore --configuration Release --output artifacts/packages
-          dotnet pack src/Omnicell.EntityTable.Dapper.SqlServer/Omnicell.EntityTable.Dapper.SqlServer.csproj --no-restore --configuration Release --output artifacts/packages
+          dotnet pack src/EpiCms.EntityTable.Abstractions/EpiCms.EntityTable.Abstractions.csproj --no-restore --configuration Release --output artifacts/packages
+          dotnet pack src/EpiCms.EntityTable.Dapper.SqlServer/EpiCms.EntityTable.Dapper.SqlServer.csproj --no-restore --configuration Release --output artifacts/packages
       - name: Restore consumer against local package feed
         run: dotnet restore samples/Consumer/Consumer.csproj
       - name: Build and run consumer

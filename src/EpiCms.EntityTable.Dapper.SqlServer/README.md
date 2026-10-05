@@ -1,4 +1,4 @@
-# Omnicell.EntityTable.Dapper.SqlServer
+# EpiCms.EntityTable.Dapper.SqlServer
 
 Dapper-based SQL Server query implementation for `IEntityTableService`.
 Targets .NET 8 and relies on a host-provided `IEntityTableConnectionFactory`.

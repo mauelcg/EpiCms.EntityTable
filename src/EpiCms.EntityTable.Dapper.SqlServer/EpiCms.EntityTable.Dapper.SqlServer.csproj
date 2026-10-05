@@ -5,14 +5,14 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <IsPackable>true</IsPackable>
-    <PackageId>Omnicell.EntityTable.Dapper.SqlServer</PackageId>
+    <PackageId>EpiCms.EntityTable.Dapper.SqlServer</PackageId>
     <Description>Dapper and SQL Server query service for configurable entity tables.</Description>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
     <PackageReference Include="Dapper" Version="2.1.79" />
-    <ProjectReference Include="../Omnicell.EntityTable.Abstractions/Omnicell.EntityTable.Abstractions.csproj" />
+    <ProjectReference Include="../EpiCms.EntityTable.Abstractions/EpiCms.EntityTable.Abstractions.csproj" />
     <None Include="README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
 </Project>
