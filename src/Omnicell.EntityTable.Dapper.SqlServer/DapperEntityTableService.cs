@@ -2,9 +2,9 @@ using System.Data;
 using System.Text.Json;
 using Dapper;
 using Microsoft.Extensions.DependencyInjection;
-using Omnicell.EntityTable.Abstractions;
+using EpiCms.EntityTable.Abstractions;
 
-namespace Omnicell.EntityTable.Dapper.SqlServer;
+namespace EpiCms.EntityTable.Dapper.SqlServer;
 
 public sealed class DapperEntityTableService(
     IEntityTableRegistry registry,

@@ -1,6 +1,6 @@
 using System.Data;
 
-namespace Omnicell.EntityTable.Abstractions;
+namespace EpiCms.EntityTable.Abstractions;
 
 public enum EntityTableDataScope
 {

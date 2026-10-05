@@ -1,7 +1,7 @@
 using System.Text.RegularExpressions;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace Omnicell.EntityTable.Abstractions;
+namespace EpiCms.EntityTable.Abstractions;
 
 public sealed class EntityTableRegistryBuilder
 {

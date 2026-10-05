@@ -1,7 +1,7 @@
-using Omnicell.EntityTable.Abstractions;
+using EpiCms.EntityTable.Abstractions;
 using Xunit;
 
-namespace Omnicell.EntityTable.Tests;
+namespace EpiCms.EntityTable.Tests;
 
 public sealed class EntityTableRegistryTests
 {

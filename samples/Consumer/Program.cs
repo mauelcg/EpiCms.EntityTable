@@ -1,6 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
-using Omnicell.EntityTable.Abstractions;
-using Omnicell.EntityTable.Dapper.SqlServer;
+using EpiCms.EntityTable.Abstractions;
+using EpiCms.EntityTable.Dapper.SqlServer;
 
 var services = new ServiceCollection();
 services.AddDapperEntityTables();

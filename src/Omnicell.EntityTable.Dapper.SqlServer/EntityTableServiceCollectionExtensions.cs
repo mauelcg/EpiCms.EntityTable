@@ -1,8 +1,8 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
-using Omnicell.EntityTable.Abstractions;
+using EpiCms.EntityTable.Abstractions;
 
-namespace Omnicell.EntityTable.Dapper.SqlServer;
+namespace EpiCms.EntityTable.Dapper.SqlServer;
 
 public static class EntityTableServiceCollectionExtensions
 {
